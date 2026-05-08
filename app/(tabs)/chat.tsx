@@ -1,5 +1,5 @@
 import React from 'react';
-import { StyleSheet, View, Text, FlatList, TouchableOpacity, SafeAreaView, Image } from 'react-native';
+import { StyleSheet, View, Text, FlatList, TouchableOpacity, SafeAreaView, Image, Alert } from 'react-native';
 import { useTheme } from '@/context/ThemeContext';
 import { PROFILES } from '@/constants/MockData';
 import { Ionicons } from '@expo/vector-icons';

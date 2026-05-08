@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { StyleSheet, View, Text, TouchableOpacity, SafeAreaView } from 'react-native';
+import { StyleSheet, View, Text, TouchableOpacity, SafeAreaView, ScrollView, Image } from 'react-native';
 import { useTheme } from '@/context/ThemeContext';
 import { PROFILES } from '@/constants/MockData';
 import SwipeCard from '@/components/SwipeCard';
